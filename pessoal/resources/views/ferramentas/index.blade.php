@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'ferramentas')
+@section('title', 'Ferramentas')
 
 @section('content')
 <div class="row">
@@ -43,7 +43,7 @@
                             @forelse($ferramentas as $ferramenta)
                                 <tr>
                                     <td><strong>{{ $ferramenta->nome }}</strong></td>
-                                    <td>{{ Str::limit($ferramenta->Descrição, 50) }}</td>
+                                    <td>{{ Str::limit($ferramenta->descricao, 50) }}</td>
                                     <td>R$ {{ number_format($ferramenta->preco, 2, ',', '.') }}</td>
                                     <td>
                                         <span class="badge bg-secondary">{{ $ferramenta->tamanho }}</span>
@@ -146,8 +146,8 @@
                         </div>
                     </div>
                     <div class="mb-3">
-                        <label for="Descrição" class="form-label">Descrição *</label>
-                        <textarea class="form-control" id="Descrição" name="Descrição" rows="3" required></textarea>
+                        <label for="descricao" class="form-label">Descrição *</label>
+                        <textarea class="form-control" id="descricao" name="descricao" rows="3" required></textarea>
                     </div>
                     <div class="row">
                         <div class="col-md-6">
@@ -162,7 +162,7 @@
                                 <div class="form-check mt-4">
                                     <input class="form-check-input" type="checkbox" id="ativo" name="ativo" value="1" checked>
                                     <label class="form-check-label" for="ativo">
-                                        ferramenta ativa
+                                        Ferramenta ativa
                                     </label>
                                 </div>
                             </div>
@@ -223,8 +223,8 @@
                         </div>
                     </div>
                     <div class="mb-3">
-                        <label for="edit_Descrição" class="form-label">Descrição *</label>
-                        <textarea class="form-control" id="edit_Descrição" name="Descrição" rows="3" required></textarea>
+                        <label for="edit_descricao" class="form-label">Descrição *</label>
+                        <textarea class="form-control" id="edit_descricao" name="descricao" rows="3" required></textarea>
                     </div>
                     <div class="row">
                         <div class="col-md-6">
@@ -239,7 +239,7 @@
                                 <div class="form-check mt-4">
                                     <input class="form-check-input" type="checkbox" id="edit_ativo" name="ativo" value="1">
                                     <label class="form-check-label" for="edit_ativo">
-                                        ferramenta ativa
+                                        Ferramenta ativa
                                     </label>
                                 </div>
                             </div>
@@ -254,6 +254,7 @@
         </div>
     </div>
 </div>
+
 @endsection
 
 @section('scripts')
@@ -269,11 +270,10 @@ document.addEventListener('DOMContentLoaded', function() {
         document.getElementById('edit_preco').value = ferramenta.preco;
         document.getElementById('edit_tamanho').value = ferramenta.tamanho;
         document.getElementById('edit_categoria').value = ferramenta.categoria;
-        document.getElementById('edit_Descrição').value = ferramenta.Descrição;
+        document.getElementById('edit_descricao').value = ferramenta.descricao;
         document.getElementById('edit_estoque_minimo').value = ferramenta.estoque_minimo;
         document.getElementById('edit_ativo').checked = ferramenta.ativo;
     });
 });
 </script>
 @endsection
-
