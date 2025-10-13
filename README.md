@@ -1,4 +1,15 @@
 # CRUD LARAVEL 
+
+> o CRUD é essencial para garantir a manipulação eficiente e organizada das informações dentro de um sistema, servindo como estrutura base para o desenvolvimento de aplicações dinâmicas e interativas.
+* Create (Criar): permite adicionar novos registros ao sistema.
+* Read (Ler): exibe ou consulta dados armazenados no banco.
+* Update (Atualizar): modifica informações previamente cadastradas.
+* Delete (Excluir): remove registros do banco de dados.
+
+> Laravel é um framework PHP moderno e poderoso utilizado para o desenvolvimento de aplicações web.
+Ele segue o padrão de arquitetura MVC (Model-View-Controller), que separa a lógica da aplicação, a interface e o controle de dados, tornando o código mais organizado, limpo e fácil de manter.
+
+
 ### Tela Inicial
 <img width="671" height="755" alt="image" src="https://github.com/user-attachments/assets/c2d20d64-0b33-44e4-a1d9-0921597b6944" />
 
